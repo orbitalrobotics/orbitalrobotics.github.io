@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.465d17fd.css",
-    "main.js": "/static/js/main.58aeff99.js",
+    "main.css": "/static/css/main.03af9c19.css",
+    "main.js": "/static/js/main.f2b4a864.js",
     "static/media/blackflag_100_preview.jpg": "/static/media/blackflag_100_preview.a828a2aa74ce6da9013e.jpg",
     "static/media/astrobot.png": "/static/media/astrobot.bd375b9a57dcd33931f1.png",
     "static/media/youtube_preview.png": "/static/media/youtube_preview.5c0d86b6cc2898849687.png",
@@ -273,11 +273,11 @@
     "static/media/ai_view_ar3_catch.mp4": "/static/media/ai_view_ar3_catch.dee05a18263249a7de38.mp4",
     "static/media/hubble_capture_compressed.mp4": "/static/media/hubble_capture_compressed.7c1124a0c3a8f975c4e6.mp4",
     "static/media/in_space_segmentation_compressed.mp4": "/static/media/in_space_segmentation_compressed.ba0084374da5ac73d48c.mp4",
-    "main.465d17fd.css.map": "/static/css/main.465d17fd.css.map",
-    "main.58aeff99.js.map": "/static/js/main.58aeff99.js.map"
+    "main.03af9c19.css.map": "/static/css/main.03af9c19.css.map",
+    "main.f2b4a864.js.map": "/static/js/main.f2b4a864.js.map"
   },
   "entrypoints": [
-    "static/css/main.465d17fd.css",
-    "static/js/main.58aeff99.js"
+    "static/css/main.03af9c19.css",
+    "static/js/main.f2b4a864.js"
   ]
 }
