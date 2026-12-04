@@ -57,12 +57,31 @@ export const A = ({ href, children }) => (
 
 export const Hr = () => <hr className="border-white/10" />;
 
-const OrbArticle = ({ eyebrow, title, date, dateTime, heroImage, children }) => (
+// compactTitle: for long press-release headlines. The display size wraps a
+// ~95-character title onto eight lines in the 762px reading column; this widens
+// the header to the 1362px page column (as on News) and scales the type with
+// the viewport so it holds to two lines on desktop. Balanced wrapping keeps the
+// two lines roughly even.
+const OrbArticle = ({ eyebrow, title, date, dateTime, heroImage, compactTitle, children }) => (
   <OrbPage>
     <section className="px-6 pb-16 pt-44 md:px-10 md:pt-52">
-      <div className="mx-auto max-w-[762px]">
+      <div className={`mx-auto ${compactTitle ? 'max-w-[1362px]' : 'max-w-[762px]'}`}>
         {eyebrow && <p className="font-plex text-orb-eyebrow uppercase text-orb-accent">{eyebrow}</p>}
-        <h1 className="mt-6 font-sohne font-normal text-orb-display text-orb-text">{title}</h1>
+        {compactTitle ? (
+          <h1
+            className="mt-6 font-sohne font-normal text-orb-text"
+            style={{
+              fontSize: 'clamp(1.75rem, 3.2vw, 2.875rem)',
+              lineHeight: 1.15,
+              letterSpacing: '-0.02em',
+              textWrap: 'balance',
+            }}
+          >
+            {title}
+          </h1>
+        ) : (
+          <h1 className="mt-6 font-sohne font-normal text-orb-display text-orb-text">{title}</h1>
+        )}
         {date && (
           <time dateTime={dateTime} className="mt-6 block font-plex text-orb-label uppercase text-orb-text-2">
             {date}

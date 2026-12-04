@@ -319,16 +319,27 @@ export const MISSION_LOG = [
 export const ARTICLES = [
   {
     index: '01',
+    title: "Orbital Robotics to Supply Robotic Arm for Symphony Space's Autonomous Space Station Demonstration",
+    summary:
+      "Symphony Space has purchased a flight-grade ORA-Astrosfera robotic arm for its Prelude demonstration mission, booked to launch in Q2 2028. During the demonstration, the arm will unload two payloads from the Symphony spacecraft, deploy them, and recapture both.",
+    source: 'PRESS RELEASE',
+    href: '/news/symphony-space',
+    image: AstrosferaArm,
+    imageFit: 'contain',
+    featured: 1,
+  },
+  {
+    index: '02',
     title: "Orbital Robotics gets set to send up a pair of arms for International Space Station's robots",
     summary:
       "A free-flying NASA Astrobee aboard the ISS will demonstrate satellite capture and servicing using a pair of autonomous robotic arms built by Orbital Robotics. Astronauts will install the arms in orbit, and the equipped Astrobee will capture a second Astrobee and swap out its compute module — three demonstrations, about a month apart, targeted for Q3 2027.",
     source: 'GEEKWIRE',
     href: 'https://www.geekwire.com/2026/orbital-robotics-arms-international-space-station/',
     image: GeekWireISSPreview,
-    featured: 1,
+    featured: 2,
   },
   {
-    index: '02',
+    index: '03',
     title: 'Orbital Robotics named to the Black Flag 100 (2026)',
     summary:
       'Black Flag\'s annual ranking of the 100 early-stage deep tech companies founders are most excited about: "Orbital Robotics builds AI-powered robotic arms that autonomously capture and service spacecraft in orbit. Its deep reinforcement learning engine solves the dynamic coupling problem, positioning it at the intersection of commercial satellite growth and rising government demand for autonomous on-orbit servicing." Compiled from over 500 founder nominations across 1,500+ companies.',
@@ -337,7 +348,7 @@ export const ARTICLES = [
     image: BlackFlag100Preview,
   },
   {
-    index: '03',
+    index: '04',
     title:
       'Sophia Space and Orbital Robotics announce exploratory collaboration on on-orbit AI compute and robotic manufacturing concepts',
     summary:
@@ -347,7 +358,7 @@ export const ARTICLES = [
     image: SophiaSpacePreview,
   },
   {
-    index: '04',
+    index: '05',
     title: '2026 Winter Robotics Colloquium: Aaron Borger (Orbital Robotics)',
     summary:
       "Aaron Borger presents 'Orbital Robotics: AI, Robotics, and Autonomy for Orbital Logistics' at the UW Paul G. Allen School of Computer Science & Engineering's Winter 2026 Robotics Colloquium.",
@@ -356,7 +367,7 @@ export const ARTICLES = [
     image: UWTalkPreview,
   },
   {
-    index: '05',
+    index: '06',
     title: 'Save Hubble Coalition',
     summary:
       "Join the Save Hubble Coalition — a collaborative effort to preserve one of humanity's greatest scientific achievements through innovative on-orbit servicing technology.",
@@ -365,7 +376,7 @@ export const ARTICLES = [
     image: SaveHubblePreview,
   },
   {
-    index: '06',
+    index: '07',
     title: 'Orbital Robotics reaches out with a plan for robotic arms that use AI',
     summary:
       "GeekWire covers Orbital Robotics' mission to develop AI-powered robotic arms for space. CEO Aaron Borger discusses partnerships with the U.S. Space Force and plans to service the Hubble Space Telescope.",
@@ -374,7 +385,7 @@ export const ARTICLES = [
     image: GeekWire2026Preview,
   },
   {
-    index: '07',
+    index: '08',
     title: 'Startup Showcase: Orbital Robotics',
     summary:
       "The Aerospace Corporation features Orbital Robotics in their startup showcase, highlighting the company's autonomous robotic arm and perception system for on-orbit refueling and repair, powered by their deep reinforcement learning algorithm.",
@@ -383,7 +394,7 @@ export const ARTICLES = [
     image: AerospaceCorpPreview,
   },
   {
-    index: '08',
+    index: '09',
     title: 'Company Launch Tracker: Orbital Robotics',
     summary:
       'Company Launch Tracker profiles Orbital Robotics, featuring CEO Aaron Borger and our mission to build AI-controlled space robots for national security, space construction, and off-world resource gathering.',
@@ -392,7 +403,7 @@ export const ARTICLES = [
     image: CompanyLaunchTrackerPreview,
   },
   {
-    index: '09',
+    index: '10',
     title: 'Orbital Robotics partners with Starcloud on space-based AI',
     summary:
       'Orbital Robotics signs an LOI with Starcloud to partner on space-based AI. The partnership aims to provide AI-controlled robotic arms to aid with assembling, docking, maintaining, and upgrading datacenter modules.',
@@ -402,7 +413,7 @@ export const ARTICLES = [
     imageFit: 'contain',
   },
   {
-    index: '10',
+    index: '11',
     title: 'Orbital Robotics at TechCrunch Disrupt 2025',
     summary:
       'Orbital Robotics pitches at TechCrunch Disrupt 2025, showcasing AI solutions for space infrastructure. Watch the full pitch and learn more about our vision for the future of space.',
@@ -411,7 +422,7 @@ export const ARTICLES = [
     image: TechCrunchPreview,
   },
   {
-    index: '11',
+    index: '12',
     title: "Startup Radar: it's all about AI for early-stage Seattle companies",
     summary:
       "GeekWire highlights our work in AI for space robotics and how we're shaping the future of autonomous servicing in orbit.",
@@ -420,7 +431,7 @@ export const ARTICLES = [
     image: GeekWirePreview,
   },
   {
-    index: '12',
+    index: '13',
     title: 'Space Ocean and Orbital Robotics team up on in-space robotics',
     summary:
       'Space Ocean signs an LOI with Orbital Robotics to explore integration of robotic arms and autonomous docking systems for future orbital servicing and infrastructure missions.',
@@ -429,7 +440,7 @@ export const ARTICLES = [
     image: SpaceOceanPreview,
   },
   {
-    index: '13',
+    index: '14',
     title: 'Beyond Max Q: AI and space robotics with Orbital Robotics',
     summary:
       'Host Mollie Jahner and co-host Anne Bly interview Aaron Borger, CEO of Orbital Robotics, on AI in space robotics, safety challenges, startup funding strategies, and demonstrating technology in orbit before securing customer contracts.',
@@ -438,7 +449,7 @@ export const ARTICLES = [
     image: BeyondMaxQPreview,
   },
   {
-    index: '14',
+    index: '15',
     title: 'Space Dirt: Orbital Robotics builds the next generation of autonomous rendezvous tech',
     summary:
       "Space Dirt highlights Orbital Robotics for its work in developing autonomous rendezvous, proximity operations, and capture (RPOC) systems, key for on-orbit servicing, refueling, relocation, and debris removal. CEO Aaron Borger notes the company's mission to enable high mobility and sustainable orbital operations.",
