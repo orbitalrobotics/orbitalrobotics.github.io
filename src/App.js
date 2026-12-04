@@ -18,6 +18,7 @@ import OrbContact from './pages/orb/OrbContact';
 import OrbStarcloudAnnouncement from './pages/orb/news/OrbStarcloudAnnouncement';
 import OrbTechCrunchAnnouncement from './pages/orb/news/OrbTechCrunchAnnouncement';
 import OrbSaveHubble from './pages/orb/news/OrbSaveHubble';
+import OrbSymphonySpace from './pages/orb/news/OrbSymphonySpace';
 import OrbPreview from './pages/OrbPreview';
 import './styles/global.css';
 
@@ -69,6 +70,12 @@ function App() {
           <Route path="/news/starcloud-partnership" element={<OrbStarcloudAnnouncement />} />
           <Route path="/news/techcrunch-disrupt" element={<OrbTechCrunchAnnouncement />} />
           <Route path="/news/save-hubble" element={<OrbSaveHubble />} />
+          <Route path="/news/orbital-robotics-sells-space-robotic-arm-to-symphony-space" element={<OrbSymphonySpace />} />
+          {/* The release first went live at this shorter address. */}
+          <Route
+            path="/news/symphony-space"
+            element={<Navigate to="/news/orbital-robotics-sells-space-robotic-arm-to-symphony-space" replace />}
+          />
           <Route path="/contact" element={<OrbContact />} />
           <Route
             path="/*"
