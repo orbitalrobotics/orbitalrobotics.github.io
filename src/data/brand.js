@@ -323,7 +323,7 @@ export const ARTICLES = [
     summary:
       "Symphony Space has purchased a flight-grade ORA-Astrosfera robotic arm for its Prelude demonstration mission, booked to launch in Q2 2028. During the demonstration, the arm will unload two payloads from the Symphony spacecraft, deploy them, and recapture both.",
     source: 'PRESS RELEASE',
-    href: '/news/symphony-space',
+    href: '/news/orbital-robotics-sells-space-robotic-arm-to-symphony-space',
     image: AstrosferaArm,
     imageFit: 'contain',
     featured: 1,
