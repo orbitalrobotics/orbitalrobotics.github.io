@@ -25,6 +25,17 @@ export const Lead = ({ children }) => (
   <p className="font-sohne text-orb-lead leading-[1.4] text-orb-text">{children}</p>
 );
 
+// Subhead: a press release's standfirst. Sits between the compact headline
+// (~46px) and body copy (~20px) so it reads as a summary, not a second title.
+export const Subhead = ({ children }) => (
+  <p
+    className="font-sohne text-orb-text"
+    style={{ fontSize: 'clamp(1.125rem, 1.95vw, 1.75rem)', lineHeight: 1.35, letterSpacing: '-0.02em' }}
+  >
+    {children}
+  </p>
+);
+
 export const H2 = ({ children }) => (
   <h2 className="font-sohne font-normal text-orb-h2 text-orb-text">{children}</h2>
 );
@@ -62,7 +73,9 @@ export const Hr = () => <hr className="border-white/10" />;
 // the header to the 1362px page column (as on News) and scales the type with
 // the viewport so it holds to two lines on desktop. Balanced wrapping keeps the
 // two lines roughly even.
-const OrbArticle = ({ eyebrow, title, date, dateTime, heroImage, compactTitle, children }) => (
+// wide: an 860px reading column instead of 762px, so a long release runs a
+// little wider and less far down the page.
+const OrbArticle = ({ eyebrow, title, date, dateTime, heroImage, compactTitle, wide, children }) => (
   <OrbPage>
     <section className="px-6 pb-16 pt-44 md:px-10 md:pt-52">
       <div className={`mx-auto ${compactTitle ? 'max-w-[1362px]' : 'max-w-[762px]'}`}>
@@ -101,7 +114,7 @@ const OrbArticle = ({ eyebrow, title, date, dateTime, heroImage, compactTitle, c
     )}
 
     <section className="px-6 py-16 md:px-10 md:py-20">
-      <div className="mx-auto flex max-w-[762px] flex-col gap-8">
+      <div className={`mx-auto flex flex-col gap-8 ${wide ? 'max-w-[860px]' : 'max-w-[762px]'}`}>
         {children}
 
         <Link

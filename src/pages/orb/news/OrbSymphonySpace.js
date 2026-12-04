@@ -1,5 +1,5 @@
 import React from 'react';
-import OrbArticle, { A, H3, Hr, Lead, P } from '../../../components/orb/OrbArticle';
+import OrbArticle, { A, H3, Hr, P, Subhead } from '../../../components/orb/OrbArticle';
 
 // Press release: Symphony Space purchases an ORA-Astrosfera arm for its Prelude
 // demonstration mission. Copy is taken verbatim from the issued release.
@@ -11,11 +11,12 @@ const OrbSymphonySpace = () => (
     date="December 4, 2026"
     dateTime="2026-12-04"
     compactTitle
+    wide
   >
-    <Lead>
+    <Subhead>
       Orbital Robotics will unload, deploy, and recapture two payloads during Symphony Space&rsquo;s
       Prelude demonstration mission.
-    </Lead>
+    </Subhead>
 
     <P>
       <strong className="text-orb-text">Seattle, Washington. December 4, 2026:</strong> Orbital
